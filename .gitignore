@@ -3,3 +3,7 @@ dist
 .DS_Store
 *.local
 coverage
+
+# TypeScript's incremental build cache. Machine-specific, rewritten by every `tsc -b`,
+# and pure churn in a diff — it was tracked by accident in 057dd90.
+tsconfig.tsbuildinfo
