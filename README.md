@@ -8,7 +8,7 @@ you played, and advances on its own. You never take your hands off the uke.
 
 Status: **feature-complete for v1, never tested on a real instrument.** Detection, both
 tuner modes, the scheduler, transitions, ear training, settings, offline support and the
-practice UI are built and covered by 109 tests — but every number comes from synthesised
+practice UI are built and covered by 116 tests — but every number comes from synthesised
 audio. See `docs/BUILD_PROMPT.md`.
 
 ```
